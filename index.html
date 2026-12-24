@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#5b2bc7" />
+    <meta
+      name="description"
+      content="EE320 Communication Principles: interactive lessons. Change the signals and see what happens."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%235b2bc7'/%3E%3Cpath d='M10 32c5-20 9-20 14 0s9 20 14 0 9-20 16 0' fill='none' stroke='%23fff' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E"
+    />
+    <title>EE320 Communication Principles</title>
+    <script type="module" crossorigin src="./assets/index-DxxRGstS.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-T8jjqioa.css">
+    <link rel="manifest" href="./manifest.webmanifest">
+    <link rel="apple-touch-icon" href="./icon-180.png">
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <p style="max-width: 34em; margin: 15vh auto; padding: 0 1.5em; font: 1.1em/1.6 sans-serif">
+        These lessons need JavaScript. Turn it on in the settings of the browser, then open the page again.
+      </p>
+    </noscript>
+    <script>
+      // Written for browsers that cannot run the lessons: they see what to do, not an empty page.
+      ;(function () {
+        var ok =
+          "CSSPropertyRule" in window &&
+          window.CSS &&
+          CSS.supports &&
+          CSS.supports("color", "color-mix(in oklab, red, blue)")
+        if (ok) return
+        document.documentElement.setAttribute("data-old", "")
+        document.getElementById("root").innerHTML =
+          '<div style="max-width:34em;margin:15vh auto;padding:0 1.5em;font:1.1em/1.6 sans-serif">' +
+          '<h1 style="font-size:1.5em;line-height:1.25">Please update your browser</h1>' +
+          "<p>These lessons need Chrome or Edge 111, Safari 16.4, Firefox 128, or a newer version. " +
+          "On an iPhone or an iPad, update the system to iOS 16.4 or newer.</p></div>"
+      })()
+    </script>
+  </body>
+</html>
